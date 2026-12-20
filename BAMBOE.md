@@ -16,7 +16,7 @@ Bamboe Drive is not affiliated with or endorsed by Nextcloud GmbH.
 | Server | `https://drive.bamboemail.com`, enforced (users cannot change it) |
 | Login | Browser login flow → Bamboe SSO (same password as the mailbox) |
 | Updater | `https://bamboemail.com/drive/desktop/update/` (not updates.nextcloud.org) |
-| Colours | `#4a9e2b` |
+| Colours | `#347B5A` (logo palette since 14/12/2026; dark #1E4436, light #54A482) |
 | Provider list | off |
 | Windows shell extension and CfAPI GUIDs | new, unique to Bamboe Drive |
 

@@ -595,7 +595,7 @@ void Systray::setupContextMenu()
     // Bamboe: open Bamboe Drive in the browser ("Open on web", as in other sync apps).
     auto webAction = _contextMenu->addAction(tr("Open %1 on web").arg(Theme::instance()->appNameGUI()), this, [] {
         if (const auto userModel = UserModel::instance()) {
-            userModel->openCurrentAccountServer();
+            userModel->openCurrentAccountFilesInBrowser();
         }
     });
     webAction->setVisible(!AccountManager::instance()->accounts().isEmpty());

@@ -197,6 +197,7 @@ public Q_SLOTS:
     void setNotificationRefreshInterval(std::chrono::milliseconds interval);
     void forceSyncNow() const;
     void openServer() const;
+    void openFilesInBrowser() const;
     void slotAccountCapabilitiesChangedRefreshGroupFolders();
     void slotFetchGroupFolders();
 
@@ -391,6 +392,7 @@ public Q_SLOTS:
     void openCurrentAccountFileProviderDomain();
 #endif
     void openCurrentAccountServer();
+    void openCurrentAccountFilesInBrowser();
     void openCurrentAccountFolderFromTrayInfo(const QString &fullRemotePath);
     void setCurrentUserId(const int id);
     void login(const int id);

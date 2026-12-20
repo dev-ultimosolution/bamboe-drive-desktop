@@ -1706,6 +1706,12 @@ void User::openServer() const
     QDesktopServices::openUrl(url);
 }
 
+// Bamboe: open the Files app directly instead of the server landing page.
+void User::openFilesInBrowser() const
+{
+    QDesktopServices::openUrl(Utility::concatUrlPath(_account->account()->url(), QStringLiteral("/apps/files/files")));
+}
+
 #ifdef BUILD_FILE_PROVIDER_MODULE
 void User::openFileProviderDomain() const
 {
@@ -2593,6 +2599,15 @@ void UserModel::openCurrentAccountServer()
     }
 
     _users[_currentUserId]->openServer();
+}
+
+void UserModel::openCurrentAccountFilesInBrowser()
+{
+    if (_currentUserId < 0 || _currentUserId >= _users.size()) {
+        return;
+    }
+
+    _users[_currentUserId]->openFilesInBrowser();
 }
 
 void UserModel::openCurrentAccountFolderFromTrayInfo(const QString &fullRemotePath)
